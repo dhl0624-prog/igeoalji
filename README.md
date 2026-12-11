@@ -35,3 +35,18 @@
 - `cat`: `living`(생활·주방) · `food`(식품) · `beauty`(뷰티) · `christmas`(크리스마스) · `fun`(웃긴 선물)
 - `price`가 `null`이면 카드에 "가격은 쿠팡에서 확인해 주세요"로 표시됩니다.
 - `link`는 쿠팡 파트너스에서 실제 발급한 단축 링크만 넣습니다.
+
+## 배포 방법
+
+GitHub Pages가 **`gh-pages` 브랜치**를 소스로 설정되어 있습니다(저장소 Settings → Pages).
+
+따라서 수정할 때는 `main`과 `gh-pages` 두 브랜치를 함께 갱신해야 사이트에 반영됩니다.
+
+```
+git add -A
+git commit -m "상품 추가"
+git push origin main
+git push origin main:gh-pages
+```
+
+원하시면 Settings → Pages에서 Source 브랜치를 `main` / `/ (root)`로 바꿔 `main` 한 곳만 관리해도 됩니다.
